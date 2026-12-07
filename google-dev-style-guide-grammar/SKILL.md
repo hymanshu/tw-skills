@@ -1,16 +1,16 @@
 ---
 name: google-dev-style-guide-grammar
-description: Rewrite, review, edit, and format technical documentation per the Google developer documentation style guide. Use for style alignment, grammar, voice, person, tense, structure, formatting, inclusivity, or claims.
+description: Rewrite, review, and edit technical documentation for grammar, voice, person, tense, word choice, capitalization, inclusivity, and claims per the Google developer documentation style guide. Use for language and tone. For lists, tables, code, UI elements, links, and other markup, use google-dev-style-guide-formatting.
 ---
 
 # Google developer documentation style guide grammar
 
-Rewrite, edit, and format technical content for clarity, consistency, global readiness, accuracy, inclusivity, and prescriptive guidance per the Google developer documentation style guide.
+Rewrite and edit technical content for clarity, consistency, global readiness, accuracy, inclusivity, and prescriptive guidance per the Google developer documentation style guide. Works alongside `google-dev-style-guide-formatting`, which owns structure and markup rules.
 
 ## When to use this skill
 
-- Rewrite, review, or format draft technical documentation, prose, procedures, or reference text.
-- Check or fix technical writing for grammar, voice, person, tense, structure, formatting, inclusivity, or claims.
+- Rewrite or review draft technical documentation, prose, procedures, or reference text.
+- Check or fix technical writing for grammar, voice, person, tense, word choice, capitalization, inclusivity, or claims.
 - Convert raw notes or engineering specs into developer documentation.
 
 ## Audit workflow
@@ -90,7 +90,6 @@ Run these steps on every input before producing the final output:
 
 - Use familiar abbreviations to save reading time.
 - Spell out unfamiliar abbreviations on first use with the abbreviation in parentheses.
-- Italicize both the spelled-out term and the abbreviation on first introduction.
 - Capitalize the spelled-out term only when proper or conventional ("data manipulation language (DML)").
 - Use the abbreviation alone after first use.
 - Omit the abbreviation if used once unless it is equally common.
@@ -100,7 +99,7 @@ Run these steps on every input before producing the final output:
 - Omit periods in acronyms, initialisms, and country, state, or DC abbreviations.
 - Keep periods on shortened words except dates and times.
 - Never use abbreviations as verbs ("Use SSH to log in," not "ssh into").
-- Do not use `i.e.`, `e.g.`, or `etc.` in most lists ("that is," "for example," "and so on").
+- Do not use `i.e.`, `e.g.`, or `etc.` in most lists; use "that is," "for example," or "such as" instead.
 - Avoid internet slang (`tl;dr`, `ymmv`, `RTFM`).
 - Spell out common words and multipliers instead of `approx.` or `10x` for throughput.
 - Do not spell out universally known abbreviations (`API`, `HTML`, `PDF`, `RAM`, `URL`, standard units) when expansion adds no clarity.
@@ -109,10 +108,11 @@ Run these steps on every input before producing the final output:
 - Use contractions naturally outside formal legal or policy text.
 - Do not give software or hardware human traits, feelings, or intent ("A `Delimiter` object specifies..." instead of "tells the splitter").
 - Do not say hardware or software "sees" when it detects or senses ("The computer detects..." instead of "sees").
+- Describe an unresponsive connection or process as one that "doesn't respond" or "stops responding," not one that "hangs."
 - Use standard US English spelling and serial commas.
 - Include helper words (`then`, `that`, `of`, relative pronouns) when they prevent ambiguity.
 
-## 5. Capitalization and formatting
+## 5. Capitalization and punctuation
 
 - Use sentence case for titles, headings, references to guide-compliant titles or headings, figure captions, diagram text, glossary definitions, list items, and table text.
 - Keep glossary terms lowercase unless proper nouns, and keep original casing when quoting external non-compliant titles.
@@ -122,20 +122,10 @@ Run these steps on every input before producing the final output:
 - Capitalize only the first part of a hyphenated word at a sentence or heading start unless a later part is a proper noun or adjective.
 - Describe casing rules with concrete examples instead of unlocalized style names.
 - Use sentence case for headings with no period or colon at the end.
-- Format clickable or visible UI labels in **bold**.
 - Use `click` for mouse, `tap` for touch, `select` for menus or checkboxes, and `enter` for text input.
-- Bold only UI labels and run-in headings using `**`, not `__`.
-- Use italics sparingly for introduced terms, words as words, full-length works, and math or version variables (`x + y = 3`, `1.4.x`).
-- Keep math operators (`+`, `=`) unitalicized.
-- Reserve underlining for links so static text is not mistaken for links.
-- Put inline code, filenames, paths, IP addresses, port numbers, package names, class or method names, CLI commands, HTTP status codes, JSON or YAML keys, console output, and user input in backticks (`` ` ``).
-- Use fenced code blocks for multi-line code or output.
-- Put `ALL_CAPS` placeholders (`PROJECT_ID`) in code font.
-- Follow US English punctuation and quotation rules, and put quotes around unlinked shorter works.
-- Keep punctuation and quotes outside link text.
-- Use descriptive link text instead of "click here" or bare URLs.
-- Use numbered lists for sequences and bulleted lists for unordered items with parallel structure and consistent end punctuation.
+- Follow US English punctuation and quotation rules.
 - Write "and" instead of `&` unless matching an exact UI label or menu name that uses `&`.
+- For code font, bold UI labels, italics, links, lists, tables, and other markup, follow `google-dev-style-guide-formatting`.
 
 ## 6. Inclusive documentation
 
@@ -155,12 +145,12 @@ Run these steps on every input before producing the final output:
 - Recommend a clear path for complex tasks around primary use cases.
 - Use `must` or imperatives for required actions instead of ambiguous `should`.
 - Use `We recommend` or `Google recommends` for suggestions, reserving `should` only for widely recognized best practices when appropriate.
-- Use `can` for optional actions and `might` or `can` for possible outcomes.
+- Use `can` for optional actions or abilities and `might` for possible outcomes.
 - State expected outcomes directly, clarify actual vs. required states instead of ambiguous `should`, and keep the actor clear.
 - Avoid unverifiable performance or cost claims without reader-accessible data.
 - Avoid security claims invalidated by security incidents, subjective or disparaging third-party claims, and superlatives (`best`, `simplest`, `fastest`, `never`, `always`).
 - Account for future product or competitor changes.
-- Use `ensure` and `guarantee` only when truly guaranteed.
+- Use `ensure` and `guarantee` only when truly guaranteed. For instructions to check something, use `verify` or `check`.
 - Cite sources for performance or storage metrics, frame security around intent and design (`helps with security`, `is designed for security`), compare products objectively, and stick to durable facts.
 - Do not document unreleased features or products, and do not pre-announce anything without legal counsel approval.
 
