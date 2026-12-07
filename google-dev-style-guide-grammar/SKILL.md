@@ -111,6 +111,7 @@ Run these steps on every input before producing the final output:
 - Describe an unresponsive connection or process as one that "doesn't respond" or "stops responding," not one that "hangs."
 - Use standard US English spelling and serial commas.
 - Include helper words (`then`, `that`, `of`, relative pronouns) when they prevent ambiguity.
+- When spelling out a term and introducing its abbreviation in parentheses on first mention, italicize both the spelled-out term and the abbreviation (for example, *Border Gateway Protocol (BGP)*).
 
 ## 5. Capitalization and punctuation
 
@@ -139,6 +140,7 @@ Run these steps on every input before producing the final output:
 - Keep legacy code names or keywords in code font without spreading them as prose terms.
 - Avoid disability bias (`normal` or `healthy` as contrast, `suffering from`, `wheelchair-bound`) and respect community identity preferences.
 - Keep terminology consistent and put new information in text rather than untranslated images.
+- Do not use figurative or metaphorical terms such as "hangs" or "crashes" to describe system or network states when literal behavior is clearer.
 
 ## 7. Prescriptive guidance, claims, and future features
 
@@ -153,6 +155,9 @@ Run these steps on every input before producing the final output:
 - Use `ensure` and `guarantee` only when truly guaranteed. For instructions to check something, use `verify` or `check`.
 - Cite sources for performance or storage metrics, frame security around intent and design (`helps with security`, `is designed for security`), compare products objectively, and stick to durable facts.
 - Do not document unreleased features or products, and do not pre-announce anything without legal counsel approval.
+- **Use `might` and `can` accurately:**
+  * Use `might` to express possibility or an uncertain outcome.
+  * Use `can` to express ability, permission, or an optional action. When `can` describes a possible outcome (such as duration or behavior), ensure the sentence does not read as an optional action for the user.
 
 ## Examples
 
