@@ -33,6 +33,9 @@ Run these steps on every input before producing the final output:
 - Never use a note for cross-references, prerequisites, prior steps, full procedural steps, essential success information, or expected results.
 - Focus each paragraph on a single idea using concise sentences and short paragraphs (often 5 or 6 sentences or fewer).
 - Put critical information first in each paragraph, left-align text, and avoid forced line breaks inside sentences or paragraphs.
+- Use `Note` for non-critical asides, `Caution` for potentially risky actions, and `Warning` for security or data-loss risks. Use `Success` only for dynamic or interactive feedback—never in ordinary static documentation.
+
+**Single-idea paragraphs:** Address one idea per paragraph in as few words and sentences as possible. Paragraphs longer than 5 or 6 sentences often indicate too many ideas, though a single-idea paragraph may be longer if it stays focused on one point.
 
 ## 2. Lists and tables
 
@@ -74,6 +77,8 @@ Run these steps on every input before producing the final output:
 - Put a non-breaking space between numbers and most units (except currency, percent, or angle degrees), put a non-breaking space before `°C`, `°F`, or `K` with no space between `°` and `C`/`F` and no degree symbol on `K`, repeat units with `to` in ranges, and hyphenate multiplied units (`vCPU-hours`, `person-hours`).
 - Use lowercase `k` with no space and a qualifying noun for thousands (`55k download operations`), clarify ambiguous currency (`US$10`), use `per` instead of `/` in prose rates (shortening to `p` only in established abbreviations like `Gbps`), and match decimal (`kB`, `MB`, `GB`) or binary (`KiB`, `MiB`, `GiB`) byte units to the technology.
 - Use reserved example phone numbers in `800-555-0100` through `800-555-0199` with non-breaking hyphens, prefix non-NANP country codes with `+` and no space, and format extensions as `, extension 987`.
+- Join ranges with a hyphen and no spaces (do not use an en dash), or use `from ... to ...` or `through` when a hyphen creates ambiguity.
+- Use `to` rather than a hyphen so the hyphen is not confused with a minus sign, and repeat the unit on both numbers when using unit symbols or abbreviations (for example, `-40 °C to 85 °C`).
 
 ## 5. Cross-references, links, and heading targets
 
