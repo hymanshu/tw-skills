@@ -20,7 +20,7 @@ Run these steps on every input before producing the final output:
 - Classify the text type as conceptual overview, procedure, reference, or troubleshooting.
 - Check every rule group in Sections 1 through 7 against the input.
 - Apply fixes while keeping technical accuracy intact.
-- Check `references/checklist.md` and `references/example.md` before finishing.
+- Check `references/example.md` before finishing.
 - Present the rewritten Markdown first, followed by a brief edit summary.
 
 ## 1. Voice, person, tense, and reference verbs
@@ -166,4 +166,4 @@ Run these steps on every input before producing the final output:
 
 ## Examples
 
-See `references/example.md` for 50 before-and-after examples and `references/checklist.md` for a pre-submission checklist.
+See `references/example.md` for 50 before-and-after examples for a pre-submission checklist.
