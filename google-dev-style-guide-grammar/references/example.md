@@ -171,3 +171,8 @@ Use these 50 before-and-after examples, based on the Google developer documentat
     - Before: `Our product is faster than ExampleCorp's product. Our security product prevents account takeovers from phishing attacks.`
     - After: `Example Product distributes datasets and computation in memory across a cluster, which can reduce processing time for this scenario. Using Example Security Product is part of an overall strategy that helps prevent account takeovers from phishing attacks.`
     - Note: If you compare products, cite reader-accessible data and use objective, durable facts.
+51. **First mention with abbreviation:**
+     When spelling out a term and introducing its abbreviation in parentheses on first mention, italicize both the spelled-out term and the abbreviation (for example, *Border Gateway Protocol (BGP)*).
+
+   * **Before:** `Establish Border Gateway Protocol (BGP) sessions between peers.`
+   * **After:** `Establish *Border Gateway Protocol (BGP)* sessions between peers.`
